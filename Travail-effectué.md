@@ -10,10 +10,14 @@
 - **Création du dépôt, du projet terminé et ajout de tâche dans le Kanban** - *Even*
 ## 13.01.2025
 ### Matin
-- **Commencé et fini le MCD et a commencé le MLD** — *Furkan* 
+- **Commencé et fini le MCD et a commencé le MLD** — *Furkan*
+- **Cours CFC** — *Joel* 
 ### Après-midi
- - **Cours CFC** — *Furkan et Even* 
+- **Cours CFC** — *Furkan et Even*
+- **Commencement du figma** — *Joel*  
 ## 14.01.2025
 ### Matin
 - **Fini le MLD et l'a converti en MPD. Crée le logo de l'application.** — *Furkan*
+- **Amélioration du figma** — *Joel et David*
+- **Création du Wiki GitHub** — *Joel*
 ### Après-midi
