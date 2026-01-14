@@ -10,7 +10,8 @@
 ## 13.01.2025
 - **Analyse du cahier des charges** — *Toute l'équipe*
 ### Après-midi
-- **Fini le MCD et a commencé le MLD** — *Furkan YILMAZ*  
+- **Commencé et fini le MCD et a commencé le MLD** — *Furkan YILMAZ*  
 ## 14.01.2025
 ### Matin
 - **Fini le MLD et l'a converti en MPD. Crée le logo de l'application.** — *Furkan YILMAZ*
+### Après-midi
