@@ -4,12 +4,12 @@
 ## 12.01.2025
 ### Matin
 - **Analyse du cahier des charges** — *Toute l'équipe* 
-## Après-midi
+### Après-midi
 - **Rdv avec le chef de projet (14h10)** — *Toute l'équipe* 
 - **Cours CFC** — *Joel* 
 ## 13.01.2025
 - **Analyse du cahier des charges** — *Toute l'équipe*
-## Après-midi
+### Après-midi
 - **Fini le MCD et a commencé le MLD** — *Furkan YILMAZ*  
 ## 14.01.2025
 ### Matin
