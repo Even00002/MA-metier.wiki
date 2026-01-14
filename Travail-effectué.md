@@ -10,14 +10,17 @@
 - **Cours CFC** — *Joel* 
 - **Création du dépôt, du projet terminé et ajout de tâche dans le Kanban** - *Even*
 - **Malade** — *Furkan*
+- **Création du journal de suivi sur Excel** — *David*
 ## Mardi (13.01.2025)
 ### Matin
 - **Commencé et fini le MCD et a commencé le MLD** — *Furkan*
 - **Cours CFC** — *Joel* 
 - **Création du Structogramme** - *Even*
+- **Création du Figma** - *David*
 ### Après-midi
 - **Cours CFC** — *Furkan et Even*
-- **Commencement du figma** — *Joel*  
+- **Commencement du figma** — *Joel*
+- **Amélioration du Figma** — *David*  
 ## Mercredi (14.01.2025)
 ### Matin
 - **Fini le MLD et l'a converti en MPD. Crée le logo de l'application.** — *Furkan*
