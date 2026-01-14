@@ -29,3 +29,4 @@
 - **Correction du Structogrammes et Création d'un Word sur les informations pour chaque domaine** - *Even*
 ### Après-midi
 - **Documentation dans le word** - *Even*
+- **Maquette (figma) fini** - *Joel et David*
