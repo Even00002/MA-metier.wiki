@@ -21,4 +21,6 @@
 - **Fini le MLD et l'a converti en MPD. Crée le logo de l'application.** — *Furkan*
 - **Amélioration du figma** — *Joel et David*
 - **Création du Wiki GitHub** — *Joel*
+- **Correction du Structogrammes et Création d'un Word sur les informations pour chaque domaine** - *Even*
 ### Après-midi
+- **Documentation dans le word** - *Even*
