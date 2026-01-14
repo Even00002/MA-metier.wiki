@@ -12,6 +12,7 @@
 ### Matin
 - **Commencé et fini le MCD et a commencé le MLD** — *Furkan*
 - **Cours CFC** — *Joel* 
+- **Création du Structogramme** - *Even*
 ### Après-midi
 - **Cours CFC** — *Furkan et Even*
 - **Commencement du figma** — *Joel*  
