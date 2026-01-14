@@ -3,11 +3,13 @@
 # Semaine 1
 ## Lundi (12.01.2025)
 ### Matin
-- **Analyse du cahier des charges** — *Toute l'équipe* 
+- **Analyse du cahier des charges** — *Toute l'équipe*
+- **Malade** — *Furkan* 
 ### Après-midi
 - **Rdv avec le chef de projet (14h10)** — *Toute l'équipe* 
 - **Cours CFC** — *Joel* 
 - **Création du dépôt, du projet terminé et ajout de tâche dans le Kanban** - *Even*
+- **Malade** — *Furkan*
 ## Mardi (13.01.2025)
 ### Matin
 - **Commencé et fini le MCD et a commencé le MLD** — *Furkan*
