@@ -1,14 +1,14 @@
 # Suivi du projet
 
 # Semaine 1
-## 12.01.2025
+## Lundi (12.01.2025)
 ### Matin
 - **Analyse du cahier des charges** — *Toute l'équipe* 
 ### Après-midi
 - **Rdv avec le chef de projet (14h10)** — *Toute l'équipe* 
 - **Cours CFC** — *Joel* 
 - **Création du dépôt, du projet terminé et ajout de tâche dans le Kanban** - *Even*
-## 13.01.2025
+## Mardi (13.01.2025)
 ### Matin
 - **Commencé et fini le MCD et a commencé le MLD** — *Furkan*
 - **Cours CFC** — *Joel* 
@@ -16,7 +16,7 @@
 ### Après-midi
 - **Cours CFC** — *Furkan et Even*
 - **Commencement du figma** — *Joel*  
-## 14.01.2025
+## Mercredi (14.01.2025)
 ### Matin
 - **Fini le MLD et l'a converti en MPD. Crée le logo de l'application.** — *Furkan*
 - **Amélioration du figma** — *Joel et David*
