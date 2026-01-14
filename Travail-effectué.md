@@ -7,6 +7,7 @@
 ### Après-midi
 - **Rdv avec le chef de projet (14h10)** — *Toute l'équipe* 
 - **Cours CFC** — *Joel* 
+- **Création du dépôt, du projet terminé et ajout de tâche dans le Kanban** - *Even*
 ## 13.01.2025
 ### Matin
 - **Commencé et fini le MCD et a commencé le MLD** — *Furkan* 
