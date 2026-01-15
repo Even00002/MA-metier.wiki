@@ -33,3 +33,5 @@
 - **Reviser CTK pour le frontend** — *Furkan*
 ## Jeudi (15.01.2025)
 ### Matin
+- **Création de la page login du frontend et de la DB** — *Joel*
+### Après-midi
