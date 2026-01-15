@@ -30,3 +30,5 @@
 ### Après-midi
 - **Documentation dans le word** - *Even*
 - **Maquette (figma) fini** - *Joel et David*
+## Jeudi (15.01.2025)
+### Matin
