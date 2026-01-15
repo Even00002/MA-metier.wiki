@@ -34,4 +34,5 @@
 ## Jeudi (15.01.2025)
 ### Matin
 - **Création de la page login du frontend et de la DB** — *Joel*
+- **Création d'un frontend pour les page de sujets** - *Even*
 ### Après-midi
