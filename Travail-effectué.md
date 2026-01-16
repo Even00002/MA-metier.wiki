@@ -36,6 +36,8 @@
 - **Création de la page login du frontend et de la DB** — *Joel*
 - **Création d'un frontend pour les page de sujets** - *Even*
 - **Revisition et début de la création de frontends pour login** — *Furkan*
+- **Apprentissage Ctkinter** — *David*
 ### Après-midi
+- **Congé** — *David*
 - **Création de frontends pour login et signup** — *Furkan*
 - **Création d'un frontend pour les page de sujets** - *Even*
