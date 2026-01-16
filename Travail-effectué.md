@@ -38,4 +38,4 @@
 - **Revisition et début de la création de frontends pour login** — *Furkan*
 ### Après-midi
 - **Création de frontends pour login et signup** — *Furkan*
-- **Création d'un frontend pour les page de sujets, terminée** - *Even*
+- **Création d'un frontend pour les page de sujets** - *Even*
