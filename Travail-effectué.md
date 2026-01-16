@@ -39,5 +39,5 @@
 - **Apprentissage Ctkinter** — *David*
 ### Après-midi
 - **Congé** — *David*
-- **Création de frontends pour login et signup** — *Furkan*
+- **Création de frontends pour le signup** — *Furkan*
 - **Création d'un frontend pour les page de sujets** - *Even*
