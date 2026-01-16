@@ -41,3 +41,8 @@
 - **Congé** — *David*
 - **Création de frontends pour le signup** — *Furkan*
 - **Création d'un frontend pour les page de sujets** - *Even*
+## Vendredi (16.01.2025)
+### Matin
+- **Création d'un frontend pour le choix du sujet** - *Even*
+### Après-midi
+- **Création d'un frontend pour le choix du domaine** - *Even*
