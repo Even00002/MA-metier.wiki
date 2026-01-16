@@ -44,5 +44,7 @@
 ## Vendredi (16.01.2025)
 ### Matin
 - **Création d'un frontend pour le choix du sujet** - *Even*
+- **Redaction des Use Cases** - *David*
 ### Après-midi
+- **Ajout des pages admin de la maquette** - *David*
 - **Création d'un frontend pour le choix du domaine** - *Even*
