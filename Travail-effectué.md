@@ -43,9 +43,12 @@
 - **Création d'un frontend pour les page de sujets** - *Even*
 ## Vendredi (16.01.2025)
 ### Matin
+- **Modification de la DB et création de classe** - *Joel*
 - **Création d'un frontend pour le choix du sujet** - *Even*
 - **Redaction des Use Cases** - *David*
 ### Après-midi
+- **Réunion avec le chef de projet** - *Tout le monde*
+- **Réunion avec le chef de projet** - *Tout le monde*
 - **Ajout des pages admin de la maquette** - *David*
 - **Création d'un frontend pour le choix du domaine** - *Even*
 # Semaine 2
