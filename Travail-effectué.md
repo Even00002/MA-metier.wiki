@@ -69,4 +69,5 @@
 - **Fichier pour insérer les données dans la table users fait et création du fichier pour insérer des données dans les domaines et création d'un fichier Class pour sous-domaines** — *Joel* 
 ## Jeudi(22.01.2026)
 ### Matin
+- **Modification des classes domaine et subdomaine pour y mettre une ForgeinKey et modification du code pour insérer des données car incompatible avec la classe contenant la ForgeinKey** — *Joel*
 ### Après-midi
