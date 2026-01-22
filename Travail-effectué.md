@@ -78,4 +78,5 @@
 - **Modification des classes domaine et subdomaine pour y mettre une ForgeinKey et modification du code pour insérer des données car incompatible avec la classe contenant la ForgeinKey** — *Joel*
 - **Programmation des différents passages entre les domaines et les sujets puis créeation de nouvelles fenêtres pour les différent domaines et sujets** - *Even*
 ### Après-midi
+- **Modification du code pour insérer des données car incompatible avec la classe contenant la ForgeinKey et recherche sur le web pour comment faire le forum** - *Joel*
 - **Modification de la taille de la police des boutons et réparation du logo sur le frontend terminé** - *Even*
