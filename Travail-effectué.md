@@ -48,7 +48,7 @@
 - **Redaction des Use Cases** - *David*
 ### Après-midi
 - **Réunion avec le chef de projet** - *Tout le monde*
-- **Réunion avec le chef de projet** - *Tout le monde*
+- **Recherche sur le web pour améliorer la DB** - *Joel*
 - **Ajout des pages admin de la maquette** - *David*
 - **Création d'un frontend pour le choix du domaine** - *Even*
 # Semaine 2
