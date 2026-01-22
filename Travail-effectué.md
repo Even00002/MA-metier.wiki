@@ -66,4 +66,4 @@
 ### Matin
 - **Recherche pour améliorer la création de la DB et la simplifier et modification du fichier Class pour les domaines** — *Joel*
 ### Après-midi
-- **Fichier pour insérer les données dans la table users fait et création du fichier pour les domaines et sous-domaines et création d'un fichier Class pour sous-domaines** — *Joel* 
+- **Fichier pour insérer les données dans la table users fait et création du fichier pour insérer des données dans les domaines et sous-domaines et création d'un fichier Class pour sous-domaines** — *Joel* 
