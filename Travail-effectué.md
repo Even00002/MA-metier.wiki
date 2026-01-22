@@ -62,3 +62,8 @@
 - **Cours CFC** — *Joel*
 ### Après-midi
 - **Amélioration du Frontend et de la DB (création d'un fichier pour ajouter des données dans les tables)** — *Joel* 
+## Mercredi(21.01.2025)
+### Matin
+- **Recherche pour améliorer la création de la DB et la simplifier et modification du fichier Class pour les domaines** — *Joel*
+### Après-midi
+- **Fichier pour insérer les données dans la table users fait et création du fichier pour les domaines et sous-domaines et création d'un fichier Class pour sous-domaines** — *Joel* 
