@@ -5,6 +5,7 @@
 ### Matin
 - **Analyse du cahier des charges** — *Toute l'équipe*
 - **Malade** — *Furkan* 
+- **Cours CFC** - *Even*
 ### Après-midi
 - **Rdv avec le chef de projet (14h10)** — *Toute l'équipe* 
 - **Cours CFC** — *Joel* 
