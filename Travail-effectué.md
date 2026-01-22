@@ -55,19 +55,27 @@
 ## Lundi (19.01.2026)
 ### Matin
 - **amélioration de la DB** — *Joel*
+- **Cours CFC** - *Even et Furkan*
 ### Après-midi
 - **Cours CFC** — *Joel* 
+- **Documentation du Word** - *Even*
 ## Mardi(20.01.2026)
 ### Matin
 - **Cours CFC** — *Joel*
+- **Tentative de réparer le logo** - *Even*
 ### Après-midi
 - **Amélioration du Frontend et de la DB (création d'un fichier pour ajouter des données dans les tables)** — *Joel* 
+- **Cours CFC** - *Even et Furkan*
 ## Mercredi(21.01.2026)
 ### Matin
 - **Recherche pour améliorer la création de la DB et la simplifier et modification du fichier Class pour les domaines** — *Joel*
+- **Programmation des différents passages entre les domaines et les sujets puis créeation de nouvelles fenêtres pour les différent domaines et sujets** - *Even*
 ### Après-midi
 - **Fichier pour insérer les données dans la table users fait et création du fichier pour insérer des données dans les domaines et création d'un fichier Class pour sous-domaines** — *Joel* 
+- **Programmation des différents passages entre les domaines et les sujets puis créeation de nouvelles fenêtres pour les différent domaines et sujets** - *Even*
 ## Jeudi(22.01.2026)
 ### Matin
 - **Modification des classes domaine et subdomaine pour y mettre une ForgeinKey et modification du code pour insérer des données car incompatible avec la classe contenant la ForgeinKey** — *Joel*
+- **Programmation des différents passages entre les domaines et les sujets puis créeation de nouvelles fenêtres pour les différent domaines et sujets** - *Even*
 ### Après-midi
+- **Modification de la taille de la police des boutons et réparation du logo sur le frontend terminé** - *Even*
