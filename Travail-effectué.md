@@ -52,21 +52,21 @@
 - **Ajout des pages admin de la maquette** - *David*
 - **Création d'un frontend pour le choix du domaine** - *Even*
 # Semaine 2
-## Lundi (19.01.2025)
+## Lundi (19.01.2026)
 ### Matin
 - **amélioration de la DB** — *Joel*
 ### Après-midi
 - **Cours CFC** — *Joel* 
-## Mardi(20.01.2025)
+## Mardi(20.01.2026)
 ### Matin
 - **Cours CFC** — *Joel*
 ### Après-midi
 - **Amélioration du Frontend et de la DB (création d'un fichier pour ajouter des données dans les tables)** — *Joel* 
-## Mercredi(21.01.2025)
+## Mercredi(21.01.2026)
 ### Matin
 - **Recherche pour améliorer la création de la DB et la simplifier et modification du fichier Class pour les domaines** — *Joel*
 ### Après-midi
 - **Fichier pour insérer les données dans la table users fait et création du fichier pour insérer des données dans les domaines et sous-domaines et création d'un fichier Class pour sous-domaines** — *Joel* 
-## Jeudi(22)
+## Jeudi(22.01.2026)
 ### Matin
 ### Après-midi
