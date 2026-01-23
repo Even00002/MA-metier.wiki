@@ -83,6 +83,6 @@
 - **Modification de la taille de la police des boutons et réparation du logo sur le frontend terminé** - *Even*
 ## Vendredi(23.01.2026)
 ### Matin
--**améliore le forum selon la maquette** - *Even*
+- **améliore le forum selon la maquette** - *Even*
 ### Après-midi
--**répare tout les petits défauts trouvé dans les programme de la partie Frontend** - *Even*
+- **répare tout les petits défauts trouvé dans les programme de la partie Frontend** - *Even*
