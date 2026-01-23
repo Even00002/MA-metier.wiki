@@ -81,3 +81,8 @@
 ### Après-midi
 - **Modification du code pour insérer des données car incompatible avec la classe contenant la ForgeinKey et recherche sur le web pour comment faire le forum** - *Joel*
 - **Modification de la taille de la police des boutons et réparation du logo sur le frontend terminé** - *Even*
+## Vendredi(23.01.2026)
+### Matin
+-**améliore le forum selon la maquette** - *Even*
+### Après-midi
+-**répare tout les petits défauts trouvé dans les programme de la partie Frontend** - *Even*
