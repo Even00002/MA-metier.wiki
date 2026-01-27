@@ -1,7 +1,7 @@
 # Suivi du projet
 
 # Semaine 1
-## Lundi (12.01.2025)
+## Lundi (12.01.2026)
 ### Matin
 - **Analyse du cahier des charges** — *Toute l'équipe*
 - **Malade** — *Furkan* 
@@ -12,7 +12,7 @@
 - **Création du dépôt, du projet terminé et ajout de tâche dans le Kanban** - *Even*
 - **Malade** — *Furkan*
 - **Création du journal de suivi sur Excel** — *David*
-## Mardi (13.01.2025)
+## Mardi (13.01.2026)
 ### Matin
 - **Commencé et fini le MCD et a commencé le MLD** — *Furkan*
 - **Cours CFC** — *Joel* 
@@ -22,7 +22,7 @@
 - **Cours CFC** — *Furkan et Even*
 - **Commencement du figma** — *Joel*
 - **Amélioration du Figma** — *David*  
-## Mercredi (14.01.2025)
+## Mercredi (14.01.2026)
 ### Matin
 - **Fini le MLD et l'a converti en MPD. Crée le logo de l'application.** — *Furkan*
 - **Amélioration du figma** — *Joel et David*
@@ -32,7 +32,7 @@
 - **Documentation dans le word** - *Even*
 - **Maquette (figma) fini** - *Joel et David*
 - **Reviser CTK pour le frontend** — *Furkan*
-## Jeudi (15.01.2025)
+## Jeudi (15.01.2026)
 ### Matin
 - **Création de la page login du frontend et de la DB** — *Joel*
 - **Création d'un frontend pour les page de sujets** - *Even*
@@ -42,7 +42,7 @@
 - **Congé** — *David*
 - **Création de frontends pour le signup** — *Furkan*
 - **Création d'un frontend pour les page de sujets** - *Even*
-## Vendredi (16.01.2025)
+## Vendredi (16.01.2026)
 ### Matin
 - **Modification de la DB et création de classe** - *Joel*
 - **Création d'un frontend pour le choix du sujet** - *Even*
@@ -86,3 +86,9 @@
 - **améliore le forum selon la maquette** - *Even*
 ### Après-midi
 - **répare tout les petits défauts trouvé dans les programme de la partie Frontend** - *Even*
+# Semaine 3
+## Lundi (27.01.2026)
+### Matin
+- **Cours CFC** - *Even*
+### Après-midi
+- **CONGÉ**
