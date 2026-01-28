@@ -92,3 +92,12 @@
 - **Cours CFC** - *Even*
 ### Après-midi
 - **CONGÉ**
+## Mardi (28.01.2026)
+### Matin
+- **Cherche les petits défauts à améliorer dans le Frontend, Exemple taille de police ou mauvaises bordure** - *Even*
+### Après-midi
+- **Cours CFC** - *Even*
+## Mercredi (28.01.2026)
+### Matin
+- **Cherche les petits défauts à améliorer dans le Frontend** - *Even*
+### Après-midi
