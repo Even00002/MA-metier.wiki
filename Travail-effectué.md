@@ -83,21 +83,28 @@
 - **Modification de la taille de la police des boutons et réparation du logo sur le frontend terminé** - *Even*
 ## Vendredi(23.01.2026)
 ### Matin
+- **Relier le frontend à la DB pour se login avec un utilisateur, Correction de quelque bug dans le programme** - *Joel*
 - **améliore le forum selon la maquette** - *Even*
 ### Après-midi
+- **Pas là raison : Sortie à l'HEIG avec la classe** - *Joel*
 - **répare tout les petits défauts trouvé dans les programme de la partie Frontend** - *Even*
 # Semaine 3
-## Lundi (27.01.2026)
+## Lundi (26.01.2026)
 ### Matin
+- **Stocker le rôle de l'utilisateur et création d'un utilisateur, Correction de quelque bug dans le programme** - *Joel*
 - **Cours CFC** - *Even*
 ### Après-midi
-- **CONGÉ**
-## Mardi (28.01.2026)
+- **CONGÉ** - *Tout le monde*
+## Mardi (27.01.2026)
 ### Matin
+- **Cours CFC** - *Joel*
 - **Cherche les petits défauts à améliorer dans le Frontend, Exemple taille de police ou mauvaises bordure** - *Even*
 ### Après-midi
+- **Création de l'authentification pour savoir si admin, Modification des classes pour mettre  is_banned/is_muted** - *Joel*
 - **Cours CFC** - *Even*
 ## Mercredi (28.01.2026)
 ### Matin
+- **Modification du frontend pour plus de cohérence, Modification de la gestion des users, Bannisement des users** - *Joel*
 - **Cherche les petits défauts à améliorer dans le Frontend** - *Even*
 ### Après-midi
+- **Correction de quelque bug dans le programme** - *Joel*
