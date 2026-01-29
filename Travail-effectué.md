@@ -108,3 +108,5 @@
 - **Cherche les petits défauts à améliorer dans le Frontend** - *Even*
 ### Après-midi
 - **Correction de quelque bug dans le programme** - *Joel*
+## Mercredi (29.01.2026)
+### Matin
