@@ -129,6 +129,8 @@
 ### Après-midi
 - **Revoir tous les codes** — *Furkan*
 - **Correction de quelque bug dans le programme** - *Joel*
+- **Cherche les petits défauts à améliorer dans le Frontend** - *Even*
 ## Jeudi(29.01.2026)
 ### Matin
 - **Preparation pour les portes ouvertes** — *Furkan*
+- **Préparation pour la présentation** - *Even*
